@@ -14,6 +14,8 @@ Using nix:
 nix run github:ccoverstreet/rofitabs#install 
 ```
 
+This places the mediator and client into `~/.local/bin`.
+
 ### Browser Extension
 
 I have yet to publish the rofitabs extension to Firefox extensions, but the extension can be installed using the about:debugging page and adding a temporary browser extension using the manifest located in `extensions/manifest.json`.
